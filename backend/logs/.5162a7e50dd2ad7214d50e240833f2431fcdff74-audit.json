@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 30
+    },
+    "auditLog": "C:\\Users\\jamsh\\Desktop\\Projects\\AI_Tayanch\\AI_Tayanch\\AI_Tayanch\\wirm-platform\\backend\\logs\\.5162a7e50dd2ad7214d50e240833f2431fcdff74-audit.json",
+    "files": [
+        {
+            "date": 1777609006650,
+            "name": "C:\\Users\\jamsh\\Desktop\\Projects\\AI_Tayanch\\AI_Tayanch\\AI_Tayanch\\wirm-platform\\backend\\logs\\exceptions-2026-05-01.log",
+            "hash": "051eabf23c63d0443d3613abdb2f3e2e77d5e5022454a82c99f594e9f1326d38"
+        }
+    ],
+    "hashType": "sha256"
+}

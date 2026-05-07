@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 90
+    },
+    "auditLog": "C:\\Users\\Asus\\Downloads\\ai_tayanch\\ai_tayanch\\wirm-platform\\backend\\logs\\.b1c683bf84658d6fd44908e3ef18192b7b576daa-audit.json",
+    "files": [
+        {
+            "date": 1778158339711,
+            "name": "C:\\Users\\Asus\\Downloads\\ai_tayanch\\ai_tayanch\\wirm-platform\\backend\\logs\\audit-2026-05-07.log",
+            "hash": "73391ec38ed1e93ba1eb9aad218224ef408cada4cd50ad8ae182f2639f5ed45c"
+        }
+    ],
+    "hashType": "sha256"
+}

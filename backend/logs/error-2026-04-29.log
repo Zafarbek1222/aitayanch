@@ -1,0 +1,12 @@
+2026-04-29 21:22:57 [ERROR]: HTTP Response {"method":"POST","url":"/api/auth/login","statusCode":400,"duration":"24ms","ip":"::1","category":"request"}
+2026-04-29 21:23:36 [ERROR]: HTTP Response {"method":"POST","url":"/api/auth/register","statusCode":400,"duration":"4ms","ip":"::1","category":"request"}
+2026-04-29 21:25:14 [ERROR]: HTTP Response {"method":"POST","url":"/api/auth/login","statusCode":400,"duration":"3ms","ip":"::1","category":"request"}
+2026-04-29 21:25:16 [ERROR]: HTTP Response {"method":"POST","url":"/api/auth/login","statusCode":400,"duration":"3ms","ip":"::1","category":"request"}
+2026-04-29 21:25:16 [ERROR]: HTTP Response {"method":"POST","url":"/api/auth/login","statusCode":400,"duration":"2ms","ip":"::1","category":"request"}
+2026-04-29 21:25:17 [ERROR]: HTTP Response {"method":"POST","url":"/","statusCode":429,"duration":"2ms","ip":"::1","category":"request"}
+2026-04-29 21:25:17 [ERROR]: HTTP Response {"method":"POST","url":"/","statusCode":429,"duration":"1ms","ip":"::1","category":"request"}
+2026-04-29 21:25:17 [ERROR]: HTTP Response {"method":"POST","url":"/","statusCode":429,"duration":"1ms","ip":"::1","category":"request"}
+2026-04-29 21:25:17 [ERROR]: HTTP Response {"method":"POST","url":"/","statusCode":429,"duration":"1ms","ip":"::1","category":"request"}
+2026-04-29 21:25:17 [ERROR]: HTTP Response {"method":"POST","url":"/","statusCode":429,"duration":"2ms","ip":"::1","category":"request"}
+2026-04-29 21:25:17 [ERROR]: HTTP Response {"method":"POST","url":"/","statusCode":429,"duration":"2ms","ip":"::1","category":"request"}
+2026-04-29 21:25:18 [ERROR]: HTTP Response {"method":"POST","url":"/","statusCode":429,"duration":"1ms","ip":"::1","category":"request"}

@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 30
+    },
+    "auditLog": "C:\\Users\\itsen\\OneDrive\\Desktop\\Antigravity Projects\\AI_Tayanch\\AI_Tayanch\\wirm-platform\\backend\\logs\\.b9ab5c940e1923e0f10c631f63cb4a7b7f14c647-audit.json",
+    "files": [
+        {
+            "date": 1777476577408,
+            "name": "C:\\Users\\itsen\\OneDrive\\Desktop\\Antigravity Projects\\AI_Tayanch\\AI_Tayanch\\wirm-platform\\backend\\logs\\rejections-2026-04-29.log",
+            "hash": "d08584c0a6d771670b99ac30c80ccdc5098e4b405b6aa88c92ffc6524b917464"
+        }
+    ],
+    "hashType": "sha256"
+}

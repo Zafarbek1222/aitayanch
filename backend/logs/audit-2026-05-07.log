@@ -1,0 +1,185 @@
+2026-05-07 17:52:20 [INFO]: Database connected successfully.
+2026-05-07 17:52:20 [INFO]: Database synchronized.
+2026-05-07 17:52:20 [WARN]: Redis not available, using in-memory adapter
+2026-05-07 17:52:23 [WARN]: Redis: max retries reached, giving up
+2026-05-07 17:52:23 [WARN]: Redis not available, using in-memory adapter
+2026-05-07 17:52:23 [INFO]: WebSocket initialized with in-memory adapter
+2026-05-07 17:52:23 [INFO]: Server running on port 5000 in development mode.
+2026-05-07 17:52:23 [INFO]: WebSocket server initialized
+2026-05-07 17:52:23 [INFO]: Audit Action {"action":"SERVER_START","resource":"server","details":{"port":"5000","environment":"development"},"category":"audit"}
+2026-05-07 17:54:04 [INFO]: Database connected successfully.
+2026-05-07 17:54:04 [INFO]: Database synchronized.
+2026-05-07 17:54:04 [WARN]: Redis not available, using in-memory adapter
+2026-05-07 17:54:07 [WARN]: Redis: max retries reached, giving up
+2026-05-07 17:54:07 [WARN]: Redis not available, using in-memory adapter
+2026-05-07 17:54:07 [INFO]: WebSocket initialized with in-memory adapter
+2026-05-07 17:54:07 [INFO]: Server running on port 5000 in development mode.
+2026-05-07 17:54:07 [INFO]: WebSocket server initialized
+2026-05-07 17:54:07 [INFO]: Audit Action {"action":"SERVER_START","resource":"server","details":{"port":"5000","environment":"development"},"category":"audit"}
+2026-05-07 19:11:07 [INFO]: Database connected successfully.
+2026-05-07 19:11:07 [INFO]: Database synchronized.
+2026-05-07 19:11:07 [WARN]: Redis not available, using in-memory adapter
+2026-05-07 19:11:10 [WARN]: Redis: max retries reached, giving up
+2026-05-07 19:11:10 [WARN]: Redis not available, using in-memory adapter
+2026-05-07 19:11:10 [INFO]: WebSocket initialized with in-memory adapter
+2026-05-07 19:11:10 [INFO]: Server running on port 5000 in development mode.
+2026-05-07 19:11:10 [INFO]: WebSocket server initialized
+2026-05-07 19:11:10 [INFO]: Audit Action {"action":"SERVER_START","resource":"server","details":{"port":"5000","environment":"development"},"category":"audit"}
+2026-05-07 19:14:59 [INFO]: HTTP Request {"method":"GET","url":"/api/issues/admin/stats","ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","category":"request"}
+2026-05-07 19:14:59 [ERROR]: HTTP Response {"method":"GET","url":"/admin/stats","statusCode":401,"duration":"20ms","ip":"::1","category":"request"}
+2026-05-07 19:14:59 [INFO]: ::1 - - [07/May/2026:14:14:59 +0000] "GET /api/issues/admin/stats HTTP/1.1" 401 66 "http://localhost:5173/admin" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+2026-05-07 19:14:59 [INFO]: HTTP Request {"method":"GET","url":"/api/notifications/unread-count","ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","category":"request"}
+2026-05-07 19:14:59 [ERROR]: HTTP Response {"method":"GET","url":"/unread-count","statusCode":401,"duration":"3ms","ip":"::1","category":"request"}
+2026-05-07 19:14:59 [INFO]: ::1 - - [07/May/2026:14:14:59 +0000] "GET /api/notifications/unread-count HTTP/1.1" 401 66 "http://localhost:5173/admin" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+2026-05-07 19:14:59 [INFO]: HTTP Request {"method":"GET","url":"/api/issues/admin/stats","ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","category":"request"}
+2026-05-07 19:14:59 [ERROR]: HTTP Response {"method":"GET","url":"/admin/stats","statusCode":401,"duration":"5ms","ip":"::1","category":"request"}
+2026-05-07 19:14:59 [INFO]: ::1 - - [07/May/2026:14:14:59 +0000] "GET /api/issues/admin/stats HTTP/1.1" 401 66 "http://localhost:5173/admin" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+2026-05-07 19:14:59 [INFO]: HTTP Request {"method":"POST","url":"/api/auth/refresh-token","ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","category":"request"}
+2026-05-07 19:14:59 [WARN]: Security Event {"event":"MISSING_REFRESH_TOKEN","details":{"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","endpoint":"/refresh-token"},"category":"security"}
+2026-05-07 19:14:59 [ERROR]: HTTP Response {"method":"POST","url":"/refresh-token","statusCode":401,"duration":"32ms","ip":"::1","category":"request"}
+2026-05-07 19:14:59 [INFO]: ::1 - - [07/May/2026:14:14:59 +0000] "POST /api/auth/refresh-token HTTP/1.1" 401 52 "http://localhost:5173/admin" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+2026-05-07 19:14:59 [INFO]: HTTP Request {"method":"GET","url":"/api/notifications/unread-count","ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","category":"request"}
+2026-05-07 19:14:59 [ERROR]: HTTP Response {"method":"GET","url":"/unread-count","statusCode":401,"duration":"6ms","ip":"::1","category":"request"}
+2026-05-07 19:14:59 [INFO]: ::1 - - [07/May/2026:14:14:59 +0000] "GET /api/notifications/unread-count HTTP/1.1" 401 66 "http://localhost:5173/admin" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+2026-05-07 19:14:59 [INFO]: HTTP Request {"method":"POST","url":"/api/auth/refresh-token","ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","category":"request"}
+2026-05-07 19:14:59 [WARN]: Security Event {"event":"MISSING_REFRESH_TOKEN","details":{"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","endpoint":"/refresh-token"},"category":"security"}
+2026-05-07 19:14:59 [ERROR]: HTTP Response {"method":"POST","url":"/refresh-token","statusCode":401,"duration":"9ms","ip":"::1","category":"request"}
+2026-05-07 19:14:59 [INFO]: ::1 - - [07/May/2026:14:14:59 +0000] "POST /api/auth/refresh-token HTTP/1.1" 401 52 "http://localhost:5173/admin" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+2026-05-07 19:14:59 [INFO]: HTTP Request {"method":"POST","url":"/api/auth/refresh-token","ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","category":"request"}
+2026-05-07 19:14:59 [WARN]: Security Event {"event":"MISSING_REFRESH_TOKEN","details":{"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","endpoint":"/refresh-token"},"category":"security"}
+2026-05-07 19:14:59 [ERROR]: HTTP Response {"method":"POST","url":"/refresh-token","statusCode":401,"duration":"9ms","ip":"::1","category":"request"}
+2026-05-07 19:14:59 [INFO]: ::1 - - [07/May/2026:14:14:59 +0000] "POST /api/auth/refresh-token HTTP/1.1" 401 52 "http://localhost:5173/admin" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+2026-05-07 19:14:59 [INFO]: HTTP Request {"method":"POST","url":"/api/auth/refresh-token","ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","category":"request"}
+2026-05-07 19:14:59 [WARN]: Security Event {"event":"MISSING_REFRESH_TOKEN","details":{"ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","endpoint":"/refresh-token"},"category":"security"}
+2026-05-07 19:14:59 [ERROR]: HTTP Response {"method":"POST","url":"/refresh-token","statusCode":401,"duration":"5ms","ip":"::1","category":"request"}
+2026-05-07 19:14:59 [INFO]: ::1 - - [07/May/2026:14:14:59 +0000] "POST /api/auth/refresh-token HTTP/1.1" 401 52 "http://localhost:5173/admin" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+2026-05-07 19:15:09 [INFO]: HTTP Request {"method":"POST","url":"/api/auth/login","ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","category":"request"}
+2026-05-07 19:15:09 [ERROR]: Application Error Notoʻgʻri maʼlumotlar {"context":{"errorId":"1b21da6c-383e-408e-ac75-35ae49a26316","method":"POST","url":"/api/auth/login","ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","body":{"phone":"+8801000000001","password":"Admin@123","rememberMe":false},"query":{},"params":{},"stack":"Error: Notoʻgʻri maʼlumotlar\n    at Object.login (file:///C:/Users/Asus/Downloads/ai_tayanch/ai_tayanch/wirm-platform/backend/src/services/authService.js:34:13)\n    at async login (file:///C:/Users/Asus/Downloads/ai_tayanch/ai_tayanch/wirm-platform/backend/src/controllers/authController.js:23:22)","type":"operational"},"category":"error"}
+2026-05-07 19:15:09 [ERROR]: HTTP Response {"method":"POST","url":"/api/auth/login","statusCode":401,"duration":"19ms","ip":"::1","category":"request"}
+2026-05-07 19:15:09 [INFO]: ::1 - - [07/May/2026:14:15:09 +0000] "POST /api/auth/login HTTP/1.1" 401 518 "http://localhost:5173/login" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+2026-05-07 19:15:10 [INFO]: HTTP Request {"method":"POST","url":"/api/auth/login","ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","category":"request"}
+2026-05-07 19:15:10 [ERROR]: HTTP Response {"method":"POST","url":"/","statusCode":429,"duration":"4ms","ip":"::1","category":"request"}
+2026-05-07 19:15:10 [INFO]: ::1 - - [07/May/2026:14:15:10 +0000] "POST /api/auth/login HTTP/1.1" 429 72 "http://localhost:5173/login" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+2026-05-07 19:15:21 [INFO]: HTTP Request {"method":"GET","url":"/api/auth/google","ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","category":"request"}
+2026-05-07 19:15:21 [INFO]: HTTP Response {"method":"GET","url":"/google","statusCode":200,"duration":"3ms","ip":"::1","category":"request"}
+2026-05-07 19:15:21 [INFO]: ::1 - - [07/May/2026:14:15:21 +0000] "GET /api/auth/google HTTP/1.1" 200 222 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+2026-05-07 19:15:25 [INFO]: HTTP Request {"method":"GET","url":"/api/locations","ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","category":"request"}
+2026-05-07 19:15:25 [INFO]: HTTP Response {"method":"GET","url":"/","statusCode":200,"duration":"15ms","ip":"::1","category":"request"}
+2026-05-07 19:15:25 [INFO]: ::1 - - [07/May/2026:14:15:25 +0000] "GET /api/locations HTTP/1.1" 200 1256 "http://localhost:5173/onboarding" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+2026-05-07 19:15:25 [INFO]: HTTP Request {"method":"GET","url":"/api/locations","ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","category":"request"}
+2026-05-07 19:15:25 [INFO]: HTTP Response {"method":"GET","url":"/","statusCode":200,"duration":"6ms","ip":"::1","category":"request"}
+2026-05-07 19:15:25 [INFO]: ::1 - - [07/May/2026:14:15:25 +0000] "GET /api/locations HTTP/1.1" 200 1256 "http://localhost:5173/onboarding" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+2026-05-07 19:15:52 [INFO]: HTTP Request {"method":"POST","url":"/api/auth/register","ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","category":"request"}
+2026-05-07 19:15:52 [ERROR]: HTTP Response {"method":"POST","url":"/","statusCode":429,"duration":"2ms","ip":"::1","category":"request"}
+2026-05-07 19:15:52 [INFO]: ::1 - - [07/May/2026:14:15:52 +0000] "POST /api/auth/register HTTP/1.1" 429 72 "http://localhost:5173/onboarding" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+2026-05-07 19:15:53 [INFO]: HTTP Request {"method":"POST","url":"/api/auth/register","ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","category":"request"}
+2026-05-07 19:15:53 [ERROR]: HTTP Response {"method":"POST","url":"/","statusCode":429,"duration":"1ms","ip":"::1","category":"request"}
+2026-05-07 19:15:53 [INFO]: ::1 - - [07/May/2026:14:15:53 +0000] "POST /api/auth/register HTTP/1.1" 429 72 "http://localhost:5173/onboarding" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+2026-05-07 19:22:49 [INFO]: HTTP Request {"method":"GET","url":"/api/locations","ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","category":"request"}
+2026-05-07 19:22:49 [INFO]: HTTP Response {"method":"GET","url":"/","statusCode":200,"duration":"5ms","ip":"::1","category":"request"}
+2026-05-07 19:22:50 [INFO]: ::1 - - [07/May/2026:14:22:49 +0000] "GET /api/locations HTTP/1.1" 200 1256 "http://localhost:5173/onboarding" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+2026-05-07 19:22:50 [INFO]: HTTP Request {"method":"GET","url":"/api/locations","ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","category":"request"}
+2026-05-07 19:22:50 [INFO]: HTTP Response {"method":"GET","url":"/","statusCode":200,"duration":"10ms","ip":"::1","category":"request"}
+2026-05-07 19:22:50 [INFO]: ::1 - - [07/May/2026:14:22:50 +0000] "GET /api/locations HTTP/1.1" 200 1256 "http://localhost:5173/onboarding" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+2026-05-07 19:22:53 [INFO]: HTTP Request {"method":"GET","url":"/api/locations","ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","category":"request"}
+2026-05-07 19:22:53 [INFO]: HTTP Response {"method":"GET","url":"/","statusCode":200,"duration":"5ms","ip":"::1","category":"request"}
+2026-05-07 19:22:53 [INFO]: ::1 - - [07/May/2026:14:22:53 +0000] "GET /api/locations HTTP/1.1" 200 1256 "http://localhost:5173/onboarding" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+2026-05-07 19:22:53 [INFO]: HTTP Request {"method":"GET","url":"/api/locations","ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","category":"request"}
+2026-05-07 19:22:53 [INFO]: HTTP Response {"method":"GET","url":"/","statusCode":200,"duration":"6ms","ip":"::1","category":"request"}
+2026-05-07 19:22:53 [INFO]: ::1 - - [07/May/2026:14:22:53 +0000] "GET /api/locations HTTP/1.1" 200 1256 "http://localhost:5173/onboarding" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+2026-05-07 19:22:57 [INFO]: HTTP Request {"method":"POST","url":"/api/auth/login","ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","category":"request"}
+2026-05-07 19:22:57 [ERROR]: HTTP Response {"method":"POST","url":"/","statusCode":429,"duration":"2ms","ip":"::1","category":"request"}
+2026-05-07 19:22:57 [INFO]: ::1 - - [07/May/2026:14:22:57 +0000] "POST /api/auth/login HTTP/1.1" 429 72 "http://localhost:5173/login" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+2026-05-07 19:23:00 [INFO]: HTTP Request {"method":"POST","url":"/api/auth/login","ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","category":"request"}
+2026-05-07 19:23:00 [ERROR]: HTTP Response {"method":"POST","url":"/","statusCode":429,"duration":"2ms","ip":"::1","category":"request"}
+2026-05-07 19:23:00 [INFO]: ::1 - - [07/May/2026:14:23:00 +0000] "POST /api/auth/login HTTP/1.1" 429 72 "http://localhost:5173/login" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+2026-05-07 19:23:00 [INFO]: HTTP Request {"method":"POST","url":"/api/auth/login","ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","category":"request"}
+2026-05-07 19:23:00 [ERROR]: HTTP Response {"method":"POST","url":"/","statusCode":429,"duration":"2ms","ip":"::1","category":"request"}
+2026-05-07 19:23:00 [INFO]: ::1 - - [07/May/2026:14:23:00 +0000] "POST /api/auth/login HTTP/1.1" 429 72 "http://localhost:5173/login" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+2026-05-07 19:23:01 [INFO]: HTTP Request {"method":"POST","url":"/api/auth/login","ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","category":"request"}
+2026-05-07 19:23:01 [ERROR]: HTTP Response {"method":"POST","url":"/","statusCode":429,"duration":"1ms","ip":"::1","category":"request"}
+2026-05-07 19:23:01 [INFO]: ::1 - - [07/May/2026:14:23:01 +0000] "POST /api/auth/login HTTP/1.1" 429 72 "http://localhost:5173/login" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+2026-05-07 19:23:02 [INFO]: HTTP Request {"method":"POST","url":"/api/auth/login","ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","category":"request"}
+2026-05-07 19:23:02 [ERROR]: HTTP Response {"method":"POST","url":"/","statusCode":429,"duration":"2ms","ip":"::1","category":"request"}
+2026-05-07 19:23:02 [INFO]: ::1 - - [07/May/2026:14:23:02 +0000] "POST /api/auth/login HTTP/1.1" 429 72 "http://localhost:5173/login" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+2026-05-07 19:23:02 [INFO]: HTTP Request {"method":"POST","url":"/api/auth/login","ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","category":"request"}
+2026-05-07 19:23:02 [ERROR]: HTTP Response {"method":"POST","url":"/","statusCode":429,"duration":"3ms","ip":"::1","category":"request"}
+2026-05-07 19:23:02 [INFO]: ::1 - - [07/May/2026:14:23:02 +0000] "POST /api/auth/login HTTP/1.1" 429 72 "http://localhost:5173/login" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+2026-05-07 19:23:02 [INFO]: HTTP Request {"method":"POST","url":"/api/auth/login","ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","category":"request"}
+2026-05-07 19:23:02 [ERROR]: HTTP Response {"method":"POST","url":"/","statusCode":429,"duration":"3ms","ip":"::1","category":"request"}
+2026-05-07 19:23:02 [INFO]: ::1 - - [07/May/2026:14:23:02 +0000] "POST /api/auth/login HTTP/1.1" 429 72 "http://localhost:5173/login" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+2026-05-07 19:23:03 [INFO]: HTTP Request {"method":"POST","url":"/api/auth/login","ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","category":"request"}
+2026-05-07 19:23:03 [ERROR]: HTTP Response {"method":"POST","url":"/","statusCode":429,"duration":"2ms","ip":"::1","category":"request"}
+2026-05-07 19:23:03 [INFO]: ::1 - - [07/May/2026:14:23:03 +0000] "POST /api/auth/login HTTP/1.1" 429 72 "http://localhost:5173/login" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+2026-05-07 19:23:03 [INFO]: HTTP Request {"method":"POST","url":"/api/auth/login","ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","category":"request"}
+2026-05-07 19:23:03 [ERROR]: HTTP Response {"method":"POST","url":"/","statusCode":429,"duration":"1ms","ip":"::1","category":"request"}
+2026-05-07 19:23:03 [INFO]: ::1 - - [07/May/2026:14:23:03 +0000] "POST /api/auth/login HTTP/1.1" 429 72 "http://localhost:5173/login" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+2026-05-07 19:23:03 [INFO]: HTTP Request {"method":"POST","url":"/api/auth/login","ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","category":"request"}
+2026-05-07 19:23:03 [ERROR]: HTTP Response {"method":"POST","url":"/","statusCode":429,"duration":"1ms","ip":"::1","category":"request"}
+2026-05-07 19:23:03 [INFO]: ::1 - - [07/May/2026:14:23:03 +0000] "POST /api/auth/login HTTP/1.1" 429 72 "http://localhost:5173/login" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+2026-05-07 19:23:03 [INFO]: HTTP Request {"method":"POST","url":"/api/auth/login","ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","category":"request"}
+2026-05-07 19:23:03 [ERROR]: HTTP Response {"method":"POST","url":"/","statusCode":429,"duration":"2ms","ip":"::1","category":"request"}
+2026-05-07 19:23:03 [INFO]: ::1 - - [07/May/2026:14:23:03 +0000] "POST /api/auth/login HTTP/1.1" 429 72 "http://localhost:5173/login" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+2026-05-07 19:23:03 [INFO]: HTTP Request {"method":"POST","url":"/api/auth/login","ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","category":"request"}
+2026-05-07 19:23:03 [ERROR]: HTTP Response {"method":"POST","url":"/","statusCode":429,"duration":"1ms","ip":"::1","category":"request"}
+2026-05-07 19:23:03 [INFO]: ::1 - - [07/May/2026:14:23:03 +0000] "POST /api/auth/login HTTP/1.1" 429 72 "http://localhost:5173/login" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+2026-05-07 19:23:04 [INFO]: HTTP Request {"method":"POST","url":"/api/auth/login","ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","category":"request"}
+2026-05-07 19:23:04 [ERROR]: HTTP Response {"method":"POST","url":"/","statusCode":429,"duration":"1ms","ip":"::1","category":"request"}
+2026-05-07 19:23:04 [INFO]: ::1 - - [07/May/2026:14:23:04 +0000] "POST /api/auth/login HTTP/1.1" 429 72 "http://localhost:5173/login" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+2026-05-07 19:23:04 [INFO]: HTTP Request {"method":"POST","url":"/api/auth/login","ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","category":"request"}
+2026-05-07 19:23:04 [ERROR]: HTTP Response {"method":"POST","url":"/","statusCode":429,"duration":"2ms","ip":"::1","category":"request"}
+2026-05-07 19:23:04 [INFO]: ::1 - - [07/May/2026:14:23:04 +0000] "POST /api/auth/login HTTP/1.1" 429 72 "http://localhost:5173/login" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+2026-05-07 19:23:04 [INFO]: HTTP Request {"method":"POST","url":"/api/auth/login","ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","category":"request"}
+2026-05-07 19:23:04 [ERROR]: HTTP Response {"method":"POST","url":"/","statusCode":429,"duration":"1ms","ip":"::1","category":"request"}
+2026-05-07 19:23:04 [INFO]: ::1 - - [07/May/2026:14:23:04 +0000] "POST /api/auth/login HTTP/1.1" 429 72 "http://localhost:5173/login" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+2026-05-07 19:23:04 [INFO]: HTTP Request {"method":"POST","url":"/api/auth/login","ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","category":"request"}
+2026-05-07 19:23:04 [ERROR]: HTTP Response {"method":"POST","url":"/","statusCode":429,"duration":"1ms","ip":"::1","category":"request"}
+2026-05-07 19:23:04 [INFO]: ::1 - - [07/May/2026:14:23:04 +0000] "POST /api/auth/login HTTP/1.1" 429 72 "http://localhost:5173/login" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+2026-05-07 19:23:04 [INFO]: HTTP Request {"method":"POST","url":"/api/auth/login","ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","category":"request"}
+2026-05-07 19:23:04 [ERROR]: HTTP Response {"method":"POST","url":"/","statusCode":429,"duration":"2ms","ip":"::1","category":"request"}
+2026-05-07 19:23:04 [INFO]: ::1 - - [07/May/2026:14:23:04 +0000] "POST /api/auth/login HTTP/1.1" 429 72 "http://localhost:5173/login" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+2026-05-07 19:27:31 [INFO]: HTTP Request {"method":"GET","url":"/api/locations","ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","category":"request"}
+2026-05-07 19:27:31 [INFO]: HTTP Response {"method":"GET","url":"/","statusCode":200,"duration":"6ms","ip":"::1","category":"request"}
+2026-05-07 19:27:31 [INFO]: ::1 - - [07/May/2026:14:27:31 +0000] "GET /api/locations HTTP/1.1" 200 1256 "http://localhost:5173/onboarding" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+2026-05-07 19:27:31 [INFO]: HTTP Request {"method":"GET","url":"/api/locations","ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","category":"request"}
+2026-05-07 19:27:31 [INFO]: HTTP Response {"method":"GET","url":"/","statusCode":200,"duration":"6ms","ip":"::1","category":"request"}
+2026-05-07 19:27:31 [INFO]: ::1 - - [07/May/2026:14:27:31 +0000] "GET /api/locations HTTP/1.1" 200 1256 "http://localhost:5173/onboarding" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+2026-05-07 21:57:00 [INFO]: Database connected successfully.
+2026-05-07 21:57:00 [INFO]: Database synchronized.
+2026-05-07 21:57:00 [WARN]: Redis not available, using in-memory adapter
+2026-05-07 21:57:03 [WARN]: Redis: max retries reached, giving up
+2026-05-07 21:57:03 [WARN]: Redis not available, using in-memory adapter
+2026-05-07 21:57:03 [INFO]: WebSocket initialized with in-memory adapter
+2026-05-07 21:57:03 [INFO]: Server running on port 5000 in development mode.
+2026-05-07 21:57:03 [INFO]: WebSocket server initialized
+2026-05-07 21:57:03 [INFO]: Audit Action {"action":"SERVER_START","resource":"server","details":{"port":"5000","environment":"development"},"category":"audit"}
+2026-05-07 22:08:27 [INFO]: Database connected successfully.
+2026-05-07 22:08:27 [INFO]: Database synchronized.
+2026-05-07 22:08:27 [WARN]: Redis not available, using in-memory adapter
+2026-05-07 22:08:30 [WARN]: Redis: max retries reached, giving up
+2026-05-07 22:08:30 [WARN]: Redis not available, using in-memory adapter
+2026-05-07 22:08:30 [INFO]: WebSocket initialized with in-memory adapter
+2026-05-07 22:08:30 [INFO]: Server running on port 5000 in development mode.
+2026-05-07 22:08:30 [INFO]: WebSocket server initialized
+2026-05-07 22:08:30 [INFO]: Audit Action {"action":"SERVER_START","resource":"server","details":{"port":"5000","environment":"development"},"category":"audit"}
+2026-05-07 22:08:33 [INFO]: Database connected successfully.
+2026-05-07 22:08:33 [INFO]: Database synchronized.
+2026-05-07 22:08:33 [WARN]: Redis not available, using in-memory adapter
+2026-05-07 22:08:36 [WARN]: Redis: max retries reached, giving up
+2026-05-07 22:08:36 [WARN]: Redis not available, using in-memory adapter
+2026-05-07 22:08:36 [INFO]: WebSocket initialized with in-memory adapter
+2026-05-07 22:08:36 [INFO]: Server running on port 5000 in development mode.
+2026-05-07 22:08:36 [INFO]: WebSocket server initialized
+2026-05-07 22:08:36 [INFO]: Audit Action {"action":"SERVER_START","resource":"server","details":{"port":"5000","environment":"development"},"category":"audit"}
+2026-05-07 22:08:38 [INFO]: Database connected successfully.
+2026-05-07 22:08:38 [INFO]: Database synchronized.
+2026-05-07 22:08:38 [WARN]: Redis not available, using in-memory adapter
+2026-05-07 22:08:41 [WARN]: Redis: max retries reached, giving up
+2026-05-07 22:08:41 [WARN]: Redis not available, using in-memory adapter
+2026-05-07 22:08:41 [INFO]: WebSocket initialized with in-memory adapter
+2026-05-07 22:08:41 [INFO]: Server running on port 5000 in development mode.
+2026-05-07 22:08:41 [INFO]: WebSocket server initialized
+2026-05-07 22:08:41 [INFO]: Audit Action {"action":"SERVER_START","resource":"server","details":{"port":"5000","environment":"development"},"category":"audit"}
+2026-05-07 22:09:38 [INFO]: HTTP Request {"method":"POST","url":"/api/auth/seed","ip":"::1","userAgent":"curl/8.18.0","category":"request"}
+2026-05-07 22:09:39 [INFO]: HTTP Response {"method":"POST","url":"/seed","statusCode":200,"duration":"377ms","ip":"::1","category":"request"}
+2026-05-07 22:09:39 [INFO]: ::1 - - [07/May/2026:17:09:39 +0000] "POST /api/auth/seed HTTP/1.1" 200 264 "-" "curl/8.18.0"

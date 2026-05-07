@@ -1,0 +1,37 @@
+#!/usr/bin/env sh
+. "$(dirname -- "$0")/_/husky.sh"
+
+echo "Running pre-push hooks..."
+
+# Run tests for backend
+echo "Running backend tests..."
+cd backend
+npm run test || {
+  echo "Backend tests failed. Push aborted."
+  exit 1
+}
+
+# Run tests for frontend
+echo "Running frontend tests..."
+cd ../frontend
+npm run test || {
+  echo "Frontend tests failed. Push aborted."
+  exit 1
+}
+
+# Run type checking (if applicable)
+echo "Running type checks..."
+cd ../backend
+npm run lint || {
+  echo "Backend linting failed. Push aborted."
+  exit 1
+}
+
+cd ../frontend
+npm run lint || {
+  echo "Frontend linting failed. Push aborted."
+  exit 1
+}
+
+echo "Pre-push hooks passed! Pushing..."
+exit 0
